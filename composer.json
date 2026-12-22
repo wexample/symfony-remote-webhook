@@ -3,7 +3,7 @@
   "description": "What a remote posts back: the parser a provider offers, the exception a call that does not verify raises, and the answer every webhook route gives",
   "type": "library",
   "license": "MIT",
-  "version": "1.0.1",
+  "version": "2.0.0",
   "autoload": {
     "psr-4": {
       "Wexample\\SymfonyRemoteWebhook\\": "src/"
