@@ -1,6 +1,6 @@
 # symfony-remote-webhook
 
-Version: 2.0.0
+Version: 2.0.1
 
 What a remote posts back: the parser a provider offers, the exception a call that does not verify raises, and the answer every webhook route gives
 
